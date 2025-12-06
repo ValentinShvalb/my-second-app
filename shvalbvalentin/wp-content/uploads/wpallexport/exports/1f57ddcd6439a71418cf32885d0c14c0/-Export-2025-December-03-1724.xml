@@ -1,0 +1,3237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+	<node>
+		<id><![CDATA[2]]></id>
+		<title><![CDATA[Пример страницы]]></title>
+		<content><![CDATA[<!-- wp:paragraph -->
+<p>Это пример страницы. От записей в блоге она отличается тем, что остаётся на одном месте и отображается в меню сайта (в большинстве тем). На странице &laquo;Детали&raquo; владельцы сайтов обычно рассказывают о себе потенциальным посетителям. Например, так:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><p>Привет! Днём я курьер, а вечером &#8212; подающий надежды актёр. Это мой блог. Я живу в Ростове-на-Дону, люблю своего пса Джека и пинаколаду. (И ещё попадать под дождь.)</p></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>...или так:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><p>Компания &laquo;Штучки XYZ&raquo; была основана в 1971 году и с тех пор производит качественные штучки. Компания находится в Готэм-сити, имеет штат из более чем 2000 сотрудников и приносит много пользы жителям Готэма.</p></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>Перейдите <a href="https://valentinshvalb.ru/wp-admin/">в консоль</a>, чтобы удалить эту страницу и создать новые. Успехов!</p>
+<!-- /wp:paragraph -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[3]]></id>
+		<title><![CDATA[Политика конфиденциальности]]></title>
+		<content><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">Кто мы</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Наш адрес сайта: https://valentinshvalb.ru.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Комментарии</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Если посетитель оставляет комментарий на сайте, мы собираем данные указанные в форме комментария, а также IP адрес посетителя и данные user-agent браузера с целью определения спама.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Анонимизированная строка создаваемая из вашего адреса email ("хеш") может предоставляться сервису Gravatar, чтобы определить используете ли вы его. Политика конфиденциальности Gravatar доступна здесь: https://automattic.com/privacy/ . После одобрения комментария ваше изображение профиля будет видимым публично в контексте вашего комментария.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Медиафайлы</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Если вы зарегистрированный пользователь и загружаете фотографии на сайт, вам возможно следует избегать загрузки изображений с метаданными EXIF, так как они могут содержать данные вашего месторасположения по GPS. Посетители могут извлечь эту информацию скачав изображения с сайта.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Куки</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Если вы оставляете комментарий на нашем сайте, вы можете включить сохранение вашего имени, адреса email и вебсайта в куки. Это делается для вашего удобства, чтобы не заполнять данные снова при повторном комментировании. Эти куки хранятся в течение одного года.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Если у вас есть учетная запись на сайте и вы войдете в неё, мы установим временный куки для определения поддержки куки вашим браузером, куки не содержит никакой личной информации и удаляется при закрытии вашего браузера.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>При входе в учетную запись мы также устанавливаем несколько куки с данными входа и настройками экрана. Куки входа хранятся в течение двух дней, куки с настройками экрана - год. Если вы выберете возможность "Запомнить меня", данные о входе будут сохраняться в течение двух недель. При выходе из учетной записи куки входа будут удалены.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>При редактировании или публикации статьи в браузере будет сохранен дополнительный куки, он не содержит персональных данных и содержит только ID записи отредактированной вами, истекает через 1 день.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Встраиваемое содержимое других вебсайтов</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Статьи на этом сайте могут включать встраиваемое содержимое (например видео, изображения, статьи и др.), подобное содержимое ведет себя так же, как если бы посетитель зашел на другой сайт.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Эти сайты могут собирать данные о вас, использовать куки, внедрять дополнительное отслеживание третьей стороной и следить за вашим взаимодействием с внедренным содержимым, включая отслеживание взаимодействия, если у вас есть учетная запись и вы авторизовались на том сайте.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">С кем мы делимся вашими данными</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Если вы запросите сброс пароля, ваш IP будет указан в email-сообщении о сбросе.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Как долго мы храним ваши данные</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Если вы оставляете комментарий, то сам комментарий и его метаданные сохраняются неопределенно долго. Это делается для того, чтобы определять и одобрять последующие комментарии автоматически, вместо помещения их в очередь на одобрение.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Для пользователей с регистрацией на нашем сайте мы храним ту личную информацию, которую они указывают в своем профиле. Все пользователи могут видеть, редактировать или удалить свою информацию из профиля в любое время (кроме имени пользователя). Администрация вебсайта также может видеть и изменять эту информацию.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Какие у вас права на ваши данные</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>При наличии учетной записи на сайте или если вы оставляли комментарии, то вы можете запросить файл экспорта персональных данных, которые мы сохранили о вас, включая предоставленные вами данные. Вы также можете запросить удаление этих данных, это не включает данные, которые мы обязаны хранить в административных целях, по закону или целях безопасности.</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Куда отправляются ваши данные</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><strong class="privacy-policy-tutorial">Предлагаемый текст: </strong>Комментарии пользователей могут проверяться автоматическим сервисом определения спама.</p>
+<!-- /wp:paragraph -->
+]]></content>
+	</node>
+	<node>
+		<id><![CDATA[566]]></id>
+		<title><![CDATA[About]]></title>
+		<content><![CDATA[<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-1.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-3.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-2.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Business </a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-4.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Search Engine
+Optimization</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- text widget center -->
+							<!-- text widget top -->
+															<h1>WHAT WE DO</h1>		
+							<!-- text widget middle -->
+															<h2>Get tips & tricks on how to skyrocket your sales.</h2>		
+														<!-- text widget bottom -->
+							<!-- content -->
+															<p><p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly website signs to make your business stand out. ur developers are ommitted to maintaining the highest web standards so that your. quain standard guvnor gosh cras brilliant you like to boost your Twitter profile.</p></p>		
+							<!--- List content --->
+								<ul>							
+																																<li>
+																										Molestias a orci facilisis rutrum
+												</li>
+																																	<li>
+																										Distinctively brand adaptive innovation
+												</li>
+																	</ul>
+			<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">Features More											<!-- icon -->
+										</a>
+<!-- end area -->
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR SERVICE</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>We Are Providing A wide Range
+</h3>		
+														<!-- title bottom -->
+															<h1>of Services</h1>		
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-5.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-8.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Architecture & Design</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-6.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Business and Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-9.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Branding  Support   Marketing</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-7.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Coustomar & products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-10.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Banking Finance   & Support</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment 	
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>TESTIMONIAL</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted From My Clients</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" loading="lazy" />									
+										<h2>AK Robertson of Technical</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" loading="lazy" />									
+										<h2>Christina Tores CEO-Director</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+															<h3>Execllent!!</h3>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" loading="lazy" />									
+										<h2>Chicana males Marketing</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" loading="lazy" />									
+										<h2>Sabir Jennings Director</h2>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[597]]></id>
+		<title><![CDATA[Service]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR SERVICE</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>We Are Providing A wide Range
+</h3>		
+														<!-- title bottom -->
+															<h1>of Services</h1>		
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-5.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-8.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Architecture & Design</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-6.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Business and Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-9.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Branding  Support   Marketing</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-7.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Coustomar & products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-10.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Banking Finance   & Support</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR FAQ</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/faq-thumb.png" alt="" />
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment 	
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Social Follow</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Social Analysts and
+Strategists</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-02.png" alt="" />
+					<!-- number -->
+											<h3>523 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Like SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-04.png" alt="" />
+					<!-- number -->
+											<h3>23 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>View SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-03.png" alt="" />
+					<!-- number -->
+											<h3>36 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Comment </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-05.png" alt="" />
+					<!-- number -->
+											<h3>56 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Follow Membar </h4>		
+				 <!-- counter part -->		
+			<!-- image -->
+							<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/shape-01.png" alt="" />
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb3.png" alt="" />]]></content>
+	</node>
+	<node>
+		<id><![CDATA[608]]></id>
+		<title><![CDATA[Blog]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>How We Work</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Check Out Our Latest Blog</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- Blog Section -->
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/2020/10/08/the-security-risks-of-owne-change-package/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog1-390x350.jpg" alt="" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/seo/"> By Admin seo .</a>
+																																																				<a href="#"></a> 08 Oct 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/2020/10/08/the-security-risks-of-owne-change-package/">The Security Risks Of Owne Change Package</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/2020/10/08/best-construction-tips-you-will-read-this-year/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog2-390x350.jpg" alt="" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/seo/"> By Admin seo .</a>
+																																																				<a href="#"></a> 08 Oct 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/2020/10/08/best-construction-tips-you-will-read-this-year/">Best Construction Tips You Will Read This Year</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/2020/06/08/change-to-trade-credit-policy-and-procedures-2/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog3-390x350.jpg" alt="" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/seo/"> By Admin seo .</a>
+																																																				<a href="#"></a> 08 Jun 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/2020/06/08/change-to-trade-credit-policy-and-procedures-2/">Change To Trade Credit Policy And Procedures</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/2020/06/08/sluggish-changed-look-on-program/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog4-390x350.jpg" alt="" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/seo/"> By Admin seo .</a>
+																																																				<a href="#"></a> 08 Jun 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/2020/06/08/sluggish-changed-look-on-program/">Sluggish Changed Look On Program</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+			<!-- Blog Section -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[616]]></id>
+		<title><![CDATA[Blog Left Sidebar]]></title>
+		<content><![CDATA[]]></content>
+	</node>
+	<node>
+		<id><![CDATA[619]]></id>
+		<title><![CDATA[Blog Right Sidebar]]></title>
+		<content><![CDATA[]]></content>
+	</node>
+	<node>
+		<id><![CDATA[621]]></id>
+		<title><![CDATA[Blog Left Sidebar 2Column]]></title>
+		<content><![CDATA[]]></content>
+	</node>
+	<node>
+		<id><![CDATA[623]]></id>
+		<title><![CDATA[Blog Right Sidebar 2Column]]></title>
+		<content><![CDATA[]]></content>
+	</node>
+	<node>
+		<id><![CDATA[625]]></id>
+		<title><![CDATA[Contact]]></title>
+		<content><![CDATA[<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>The worlds class, flexible support via live chat, email and phone. I guarantee that you’ll be able to have any issue resolved within 24/7 hours. </p>		
+							<!-- inner title -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+																											<h3>info@example.com</br>
+demo@example.com </h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+																											<h3>27 Division St, New York, NY </br>
+10002, United States
+ </h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+																											<h3>9 900 2339 432  </br>
+998 900 233 43 
+ </h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- title -->
+															<h1>Get In Touch</h1>
+							<!-- content -->
+															<h2>Contact Us </h2>		
+<p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul>
+<form action="/poket/seo/wp-admin/admin-ajax.php#wpcf7-f657-o1" method="post" novalidate="novalidate" data-status="init">
+<input type="hidden" name="_wpcf7" value="657" />
+<input type="hidden" name="_wpcf7_version" value="5.5.4" />
+<input type="hidden" name="_wpcf7_locale" value="en_US" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f657-o1" />
+<input type="hidden" name="_wpcf7_container_post" value="0" />
+<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+<input type="text" name="text-30" value="" size="40" aria-required="true" aria-invalid="false" placeholder="Name*" />
+<input type="number" name="number-19" value="" aria-required="true" aria-invalid="false" placeholder="Phone*" />
+<input type="email" name="email-380" value="" size="40" aria-required="true" aria-invalid="false" placeholder="Email*" />
+<input type="text" name="text-30" value="" size="40" aria-required="true" aria-invalid="false" placeholder="Your Company" />
+<textarea name="textarea" cols="40" rows="6" aria-required="true" aria-invalid="false" placeholder="Text Message*"></textarea>
+<p><button type="submit">Send Message</button>
+</form>								
+			<style>/*! elementor - v3.5.4 - 23-01-2022 */
+.elementor-widget-google_maps .elementor-widget-container{overflow:hidden}.elementor-widget-google_maps iframe{height:300px}</style>		
+			<iframe frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+					src="https://maps.google.com/maps?q=London%20Eye%2C%20London%2C%20United%20Kingdom&#038;t=m&#038;z=10&#038;output=embed&#038;iwloc=near"
+					title="London Eye, London, United Kingdom"
+					aria-label="London Eye, London, United Kingdom"
+			></iframe>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[627]]></id>
+		<title><![CDATA[Team]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment]]></content>
+	</node>
+	<node>
+		<id><![CDATA[659]]></id>
+		<title><![CDATA[Faq]]></title>
+		<content><![CDATA[<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR FAQ</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/faq-thumb.png" alt="" />
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/thumb.png" alt="" />
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[663]]></id>
+		<title><![CDATA[Portfolio 3Column]]></title>
+		<content><![CDATA[<!-- title center -->
+<!-- icon position -->
+<!-- end icon position -->
+<!-- title top -->
+<h2>Our Project</h2>
+<!-- icon position -->
+<!-- end icon position -->
+<!-- title middle -->
+<h3>Our Project Studies</h3>
+<!-- title bottom -->
+<!-- image -->
+<!-- icon -->
+<!-- bar -->
+<!-- circle bar -->
+<!-- content -->
+<!-- inner title -->
+<ul id="filter">
+ 	<li data-filter="*">All</li>
+ 	<li data-filter=".branding">Branding</li>
+ 	<li data-filter=".marketing">Marketing</li>
+ 	<li data-filter=".seo">SEO</li>
+ 	<li data-filter=".web">Web</li>
+</ul>
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p1-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-1/">Demo Media Title 1</a></h3>
+Branding
+SEO
+
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p2-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-2/">Demo Media Title 2</a></h3>
+SEO
+Web
+
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p3-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-3/">Demo Media Title 3</a></h3>
+Branding
+Web
+
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p4-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-4/">Demo Media Title 4</a></h3>
+Branding
+Marketing
+
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p5-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-5/">Demo Media Title 5</a></h3>
+Marketing
+
+<!-- single portfolio -->
+<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p6-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px">
+<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg"></a>
+<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-6/">Demo Media Title 6</a></h3>
+SEO
+Web
+
+<!-- START PAGINATION -->
+<ul class="page-numbers">
+ 	<li>1</li>
+ 	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/">2</a></li>
+ 	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/"></a></li>
+</ul>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[713]]></id>
+		<title><![CDATA[Portfolio 4Column]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Our Project</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Our Project Studies</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<ul id="filter">
+						<li data-filter="*" >All </li>
+													<li   data-filter=".branding">Branding</li>
+														<li   data-filter=".marketing">Marketing</li>
+														<li   data-filter=".seo">SEO</li>
+														<li   data-filter=".web">Web</li>
+											</ul>
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p1-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-1/">Demo Media Title 1</a></h3>
+										<p>												
+												   Branding																															
+												   SEO																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p2-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-2/">Demo Media Title 2</a></h3>
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p3-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-3/">Demo Media Title 3</a></h3>
+										<p>												
+												   Branding																															
+												   Web																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p4-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-4/">Demo Media Title 4</a></h3>
+										<p>												
+												   Branding																															
+												   Marketing																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p5-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-5/">Demo Media Title 5</a></h3>
+										<p>												
+												   Marketing																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p6-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-6/">Demo Media Title 6</a></h3>
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p7.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p7.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p7-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p7.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-7/">Demo Media Title 7</a></h3>
+										<p>												
+												   Branding																															
+												   Marketing																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p8.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p8.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p8-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p8.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-8/">Demo Media Title 8</a></h3>
+										<p>												
+												   Marketing																															
+												</p>								
+						<!-- START PAGINATION -->
+						<ul class='page-numbers'>
+	<li>1</li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/">2</a></li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/"></a></li>
+</ul>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[715]]></id>
+		<title><![CDATA[Portfolio 3Column Full]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Our Project</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Our Project Studies</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<ul id="filter">
+						<li data-filter="*" >All </li>
+													<li   data-filter=".branding">Branding</li>
+														<li   data-filter=".marketing">Marketing</li>
+														<li   data-filter=".seo">SEO</li>
+														<li   data-filter=".web">Web</li>
+											</ul>
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p1-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-1/">Demo Media Title 1</a></h3>
+										<p>												
+												   Branding																															
+												   SEO																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p2-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-2/">Demo Media Title 2</a></h3>
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p3-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-3/">Demo Media Title 3</a></h3>
+										<p>												
+												   Branding																															
+												   Web																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p4-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-4/">Demo Media Title 4</a></h3>
+										<p>												
+												   Branding																															
+												   Marketing																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p5-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-5/">Demo Media Title 5</a></h3>
+										<p>												
+												   Marketing																															
+												</p>								
+											<!-- single portfolio -->
+								<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p6-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />								
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-6/">Demo Media Title 6</a></h3>
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>								
+						<!-- START PAGINATION -->
+						<ul class='page-numbers'>
+	<li>1</li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/">2</a></li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/"></a></li>
+</ul>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[717]]></id>
+		<title><![CDATA[Portfolio 4Column Full]]></title>
+		<content><![CDATA[<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Our Project  </h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Project Studies</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<ul id="filter">
+						<li data-filter="*" >All Work</li>
+													<li   data-filter=".branding">Branding</li>
+														<li   data-filter=".marketing">Marketing</li>
+														<li   data-filter=".seo">SEO</li>
+														<li   data-filter=".web">Web</li>
+											</ul>
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p1-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p1.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-1/">Demo Media Title 1</a></h3>										
+										<p>												
+												   Branding																															
+												   SEO																															
+												</p>												
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p2-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p2.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-2/">Demo Media Title 2</a></h3>										
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>												
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p3-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p3.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-3/">Demo Media Title 3</a></h3>										
+										<p>												
+												   Branding																															
+												   Web																															
+												</p>												
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p4-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p4.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-4/">Demo Media Title 4</a></h3>										
+										<p>												
+												   Branding																															
+												   Marketing																															
+												</p>												
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p5-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p5.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-5/">Demo Media Title 5</a></h3>										
+										<p>												
+												   Marketing																															
+												</p>												
+											<!-- single portfolio -->
+									<img width="420" height="370" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg 420w, https://themexbd.com/poket/seo/wp-content/uploads/2020/06/p6-300x264.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />									
+											<a data-gall="myGallery" href="https://valentinshvalb.ru/wp-content/uploads/2020/06/p6.jpg"></a>
+										<h3><a href="https://themexbd.com/poket/seo/em_portfolios/demo-media-title-6/">Demo Media Title 6</a></h3>										
+										<p>												
+												   SEO																															
+												   Web																															
+												</p>												
+						<!-- START PAGINATION -->
+						<ul class='page-numbers'>
+	<li>1</li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/">2</a></li>
+	<li><a href="https://themexbd.com/poket/seo/wp-admin/admin-ajax.php/page/2/"></a></li>
+</ul>]]></content>
+	</node>
+	<node>
+		<id><![CDATA[747]]></id>
+		<title><![CDATA[Home]]></title>
+		<content><![CDATA[<h1>
+											Search Engine Seo <br>
+							<b>Optimization.</b> <b>Socail Marketing</b> <b>Management</b> <b>Optimization</b> 								 	
+				</h1>								
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>Making us one of the leading design company around the globe.
+layouts with tons of features and availabilities. </p>		
+							<!-- inner title -->
+		[wp24_domaincheck]		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/slider-thumb.png" alt="" />
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-1.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-3.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-2.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Business </a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-4.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Search Engine
+Optimization</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- text widget center -->
+							<!-- text widget top -->
+															<h1>WHAT WE DO</h1>		
+							<!-- text widget middle -->
+															<h2>Get tips & tricks on how to skyrocket your sales.</h2>		
+														<!-- text widget bottom -->
+							<!-- content -->
+															<p><p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly website signs to make your business stand out. ur developers are ommitted to maintaining the highest web standards so that your. quain standard guvnor gosh cras brilliant you like to boost your Twitter profile.</p></p>		
+							<!--- List content --->
+								<ul>							
+																																<li>
+																										Molestias a orci facilisis rutrum
+												</li>
+																																	<li>
+																										Distinctively brand adaptive innovation
+												</li>
+																	</ul>
+			<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">Features More											<!-- icon -->
+										</a>
+<!-- end area -->
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR SERVICE</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>We Are Providing A wide Range
+</h3>		
+														<!-- title bottom -->
+															<h1>of Services</h1>		
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-5.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-8.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Architecture & Design</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-6.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Business and Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-9.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Branding  Support   Marketing</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-7.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Coustomar & products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-10.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Banking Finance   & Support</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR FAQ</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Grow your brand and business.										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Analysis & Implementation.										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/faq-thumb.png" alt="" />
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/thumb.png" alt="" />
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Molestias a orci facilisis rutrum</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Grow your brand and business.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Analysis & Implementation.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment 	
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>SOCIAL METRICS</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted by 15,000+ world-
+class brands and
+organizations of all sizes</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and user-friendly website designs to make your business stand out. </p>		
+							<!-- inner title -->
+			<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">See Our Media											<!-- icon -->
+										</a>
+<!-- end area -->
+			<style>/*! elementor - v3.10.1 - 17-01-2023 */
+.elementor-widget-image{text-align:center}.elementor-widget-image a{display:inline-block}.elementor-widget-image a img[src$=".svg"]{width:48px}.elementor-widget-image img{vertical-align:middle;display:inline-block}</style>												<img width="466" height="480" src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg 466w, https://themexbd.com/poket/seo/wp-content/uploads/2022/01/social-thumb-291x300.jpg 291w" sizes="(max-width: 466px) 100vw, 466px" />															
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>TESTIMONIAL</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted From My Clients</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" loading="lazy" />									
+										<h2>AK Robertson of Technical</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" decoding="async" loading="lazy" />									
+										<h2>Christina Tores CEO-Director</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+															<h3>Execllent!!</h3>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" loading="lazy" />									
+										<h2>Chicana males Marketing</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" decoding="async" loading="lazy" />									
+										<h2>Sabir Jennings Director</h2>											
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Social Follow</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Social Analysts and
+Strategists</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-02.png" alt="" />
+					<!-- number -->
+											<h3>523 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Like SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-04.png" alt="" />
+					<!-- number -->
+											<h3>23 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>View SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-03.png" alt="" />
+					<!-- number -->
+											<h3>36 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Comment </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-05.png" alt="" />
+					<!-- number -->
+											<h3>56 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Follow Membar </h4>		
+				 <!-- counter part -->		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb-01.png" alt="" />
+				<!--======  START wittr_car_top_right ======-->
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b1.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b3.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b4.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b5.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+				<!--====== PART ENDS ======-->		
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>How We Work</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Check Out Our Latest Blog</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- Blog Section -->
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/the-security-risks-of-owne-change-package/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog1-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/the-security-risks-of-owne-change-package/">The Security Risks Of Owne Change Package</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/best-seo-new-tips-you-will-read-this-year/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog2-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/best-seo-new-tips-you-will-read-this-year/">Best SEO New Tips You Will Read This Year</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/change-to-trade-credit-policy-and-procedures-2/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog3-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/change-to-trade-credit-policy-and-procedures-2/">Change To Trade Credit Policy And Procedures</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/sluggish-changed-look-on-program/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog4-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 08 Jun 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/sluggish-changed-look-on-program/">Sluggish Changed Look On Program</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+			<!-- Blog Section -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[1612]]></id>
+		<title><![CDATA[Home Video Page]]></title>
+		<content><![CDATA[<h1>
+											Search Engine Seo <br>
+							<b>Optimization.</b> <b>Socail Marketing</b> <b>Management</b> <b>Optimization</b> 								 	
+				</h1>								
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>Making us one of the leading design company around the globe.
+layouts with tons of features and availabilities. </p>		
+							<!-- inner title -->
+		[wp24_domaincheck]		
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-1.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-3.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-2.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Business </a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-4.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Search Engine
+Optimization</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- text widget center -->
+							<!-- text widget top -->
+															<h1>WHAT WE DO</h1>		
+							<!-- text widget middle -->
+															<h2>Get tips & tricks on how to skyrocket your sales.</h2>		
+														<!-- text widget bottom -->
+							<!-- content -->
+															<p><p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly website signs to make your business stand out. ur developers are ommitted to maintaining the highest web standards so that your. quain standard guvnor gosh cras brilliant you like to boost your Twitter profile.</p></p>		
+							<!--- List content --->
+								<ul>							
+																																<li>
+																										Molestias a orci facilisis rutrum
+												</li>
+																																	<li>
+																										Distinctively brand adaptive innovation
+												</li>
+																	</ul>
+			<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">Features More											<!-- icon -->
+										</a>
+<!-- end area -->
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR SERVICE</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>We Are Providing A wide Range
+</h3>		
+														<!-- title bottom -->
+															<h1>of Services</h1>		
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-5.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-8.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Architecture & Design</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-6.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Business and Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-9.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Branding  Support   Marketing</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-7.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Coustomar & products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://valentinshvalb.ru/wp-content/uploads/2022/02/icon-10.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Banking Finance   & Support</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR FAQ</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->		
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/faq-thumb.png" alt="" />
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/thumb.png" alt="" />
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Molestias a orci facilisis rutrum</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Grow your brand and business.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Analysis & Implementation.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment 	
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>SOCIAL METRICS</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted by 15,000+ world-
+class brands and
+organizations of all sizes</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and user-friendly website designs to make your business stand out. </p>		
+							<!-- inner title -->
+			<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">See Our Media											<!-- icon -->
+										</a>
+<!-- end area -->
+			<style>/*! elementor - v3.10.1 - 17-01-2023 */
+.elementor-widget-image{text-align:center}.elementor-widget-image a{display:inline-block}.elementor-widget-image a img[src$=".svg"]{width:48px}.elementor-widget-image img{vertical-align:middle;display:inline-block}</style>												<img width="466" height="480" src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg" alt="" loading="lazy" srcset="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg 466w, https://themexbd.com/poket/seo/wp-content/uploads/2022/01/social-thumb-291x300.jpg 291w" sizes="(max-width: 466px) 100vw, 466px" />															
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>TESTIMONIAL</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted From My Clients</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" loading="lazy" />									
+										<h2>AK Robertson of Technical</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" decoding="async" loading="lazy" />									
+										<h2>Christina Tores CEO-Director</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+															<h3>Execllent!!</h3>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" loading="lazy" />									
+										<h2>Chicana males Marketing</h2>											
+								<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Social Follow</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Social Analysts and
+Strategists</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-02.png" alt="" />
+					<!-- number -->
+											<h3>523 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Like SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-04.png" alt="" />
+					<!-- number -->
+											<h3>23 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>View SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-03.png" alt="" />
+					<!-- number -->
+											<h3>36 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Comment </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/icon-05.png" alt="" />
+					<!-- number -->
+											<h3>56 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Follow Membar </h4>		
+				 <!-- counter part -->		
+			<!-- image -->
+							<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/shape-01.png" alt="" />
+				<!-- image -->
+									<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb3.png" alt="" />
+				<!--======  START wittr_car_top_right ======-->
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b1.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b3.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b4.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b5.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://valentinshvalb.ru/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+				<!--====== PART ENDS ======-->		
+								<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>How We Work</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Check Out Our Latest Blog</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- Blog Section -->
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/the-security-risks-of-owne-change-package/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog1-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/the-security-risks-of-owne-change-package/">The Security Risks Of Owne Change Package</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/best-seo-new-tips-you-will-read-this-year/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog2-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/best-seo-new-tips-you-will-read-this-year/">Best SEO New Tips You Will Read This Year</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/change-to-trade-credit-policy-and-procedures-2/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog3-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 26 Feb 2022
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/change-to-trade-credit-policy-and-procedures-2/">Change To Trade Credit Policy And Procedures</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://themexbd.com/poket/seo/sluggish-changed-look-on-program/"> <img width="390" height="350" src="https://themexbd.com/poket/seo/wp-content/uploads/2020/10/themex-blog4-390x350.jpg" alt="" decoding="async" loading="lazy" /> </a>
+											<!--  post meta -->
+																																						<a href="https://themexbd.com/poket/seo/author/poket/"> By Admin Poket .</a>
+																																																				<a href="#"></a> 08 Jun 2020
+											<!-- title -->
+											<h2><a href="https://themexbd.com/poket/seo/sluggish-changed-look-on-program/">Sluggish Changed Look On Program</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+			<!-- Blog Section -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[1622]]></id>
+		<title><![CDATA[Home One Page]]></title>
+		<content><![CDATA[<h1>
+											Валентин Швальб <br>
+							<b>Optimization.</b> <b>Socail Marketing</b> <b>Management</b> <b>Optimization</b> 								 	
+				</h1>								
+										<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>Making us one of the leading design company around the globe.
+layouts with tons of features and availabilities. </p>		
+							<!-- inner title -->
+		[wp24_domaincheck]		
+				<!-- image -->
+									<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/slider-thumb.png" alt="" />
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-1.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-3.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-2.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Business </a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-4.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Search Engine
+Optimization</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+										<!-- text widget center -->
+							<!-- text widget top -->
+															<h1>WHAT WE DO</h1>		
+							<!-- text widget middle -->
+															<h2>Get tips & tricks on how to skyrocket your sales.</h2>		
+														<!-- text widget bottom -->
+							<!-- content -->
+															<p><p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly website signs to make your business stand out. ur developers are ommitted to maintaining the highest web standards so that your. quain standard guvnor gosh cras brilliant you like to boost your Twitter profile.</p></p>		
+							<!--- List content --->
+								<ul>							
+																																<li>
+																										Molestias a orci facilisis rutrum
+												</li>
+																																	<li>
+																										Distinctively brand adaptive innovation
+												</li>
+																	</ul>
+					<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">Features More											<!-- icon -->
+										</a>
+<!-- end area -->
+										<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR SERVICE</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>We Are Providing A wide Range
+</h3>		
+														<!-- title bottom -->
+															<h1>of Services</h1>		
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-5.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Social Media
+Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-8.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Architecture & Design</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-6.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Business and Strategy</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-9.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Branding  Support   Marketing</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-7.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Coustomar & products</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+					<!-- image -->
+					<!-- icon -->
+										<!-- custom icon -->
+					<!-- image -->
+											<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/02/icon-10.png" alt="" />
+					<!-- title -->
+						<h3><a href="#">Banking Finance   & Support</a></h3>
+															<!-- content -->
+										<!-- button -->
+				 <!-- text_box -->							
+			 <!-- service item -->							
+										<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR FAQ</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+										<a href="#" data-toggle="collapse" data-target="#collapse_4afb9c5" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_42c1a56" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+										<a href="#" data-toggle="collapse" data-target="#collapse_bb6652c" aria-expanded="true">
+											<!-- icon -->
+										   Molestias a orci facilisis rutrum										</a>
+                                        <p>We provide a full company with profissional designs, look and feel with clean.</p>										
+								 <!-- card -->	
+                     <!-- faq part -->		
+				<!-- image -->
+									<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/faq-thumb.png" alt="" />
+				<!-- image -->
+									<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/thumb.png" alt="" />
+										<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>WHAT WE DO</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Get tips & tricks on how to
+</h3>		
+														<!-- title bottom -->
+															<h1>skyrocket your sales.</h1>		
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Molestias a orci facilisis rutrum</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Grow your brand and business.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+							<!-- image -->
+									<!-- icon -->
+									<!-- custom icon -->
+																		<!-- image -->
+									<!-- title -->
+										<h3><a href="#">Analysis & Implementation.</a></h3>
+																											<!-- content -->
+								<!-- button -->
+										<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>OUR TEAM</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Best Solutions for Our Clients
+</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/team-01.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Robert Cooper</a></h5>
+						<!-- subtitle -->
+													Founder 	
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/team-02.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Nicolas Poran</a></h5>
+						<!-- subtitle -->
+													SEO Manegment 	
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/team-03.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Marisa Frontier</a></h5>
+						<!-- subtitle -->
+													Manegment 	
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/team-04.jpg" alt="">		
+							<ul>
+								<li>					
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+											<!-- icon -->
+											<a href="#">
+											</a>		
+																											</li>
+							</ul>	
+							<a href="#">
+								<!-- icon -->
+															</a>
+						<!-- title -->
+							<h5><a href="#">Tones Brown</a></h5>
+						<!-- subtitle -->
+													Devlopment 	
+										<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>SOCIAL METRICS</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted by 15,000+ world-
+class brands and
+organizations of all sizes</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and user-friendly website designs to make your business stand out. </p>		
+							<!-- inner title -->
+					<!-- area -->
+								<!--  post meta -->
+									<!-- btn default style -->
+																										<a href="#">See Our Media											<!-- icon -->
+										</a>
+<!-- end area -->
+															<img width="466" height="480" src="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg" alt="" srcset="https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb.jpg 466w, https://valentinshvalb.ru/wp-content/uploads/2022/01/social-thumb-291x300.jpg 291w" sizes="(max-width: 466px) 100vw, 466px" />															
+										<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>TESTIMONIAL</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Trusted From My Clients</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" />									
+										<h2>AK Robertson of Technical</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="82" height="80" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/tes2.png" alt="" decoding="async" />									
+										<h2>Christina Tores CEO-Director</h2>											
+						<!-- SINGLE TEAM -->
+							<!-- Start Single Testimonial -->
+										<ul>
+											<li>
+															<h3>Execllent!!</h3>
+																							</li>
+										</ul>
+								 <!-- test part -->
+										<!-- content -->	
+										<p>We help our client suceed by creating identities, digital experiences, &amp; that communicate clearlymarketing goal and look fantastic. a</p>									
+										<img width="58" height="59" src="https://valentinshvalb.ru/wp-content/uploads/2020/06/testi-01.png" alt="" decoding="async" />									
+										<h2>Chicana males Marketing</h2>											
+										<!-- title left -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>Social Follow</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Social Analysts and
+Strategists</h3>		
+														<!-- title bottom -->
+							<!-- icon position -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- end icon position -->
+							<!-- content -->
+															<p>We are passionate about our work. Our designers stay ahead of the curve to provide engaging and r-friendly. </p>		
+							<!-- inner title -->
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/icon-02.png" alt="" />
+					<!-- number -->
+											<h3>523 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Like SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/icon-04.png" alt="" />
+					<!-- number -->
+											<h3>23 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>View SEO </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/icon-03.png" alt="" />
+					<!-- number -->
+											<h3>36 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Comment </h4>		
+				 <!-- counter part -->		
+								<!-- custom icon -->
+				<!-- custom img -->
+													<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/icon-05.png" alt="" />
+					<!-- number -->
+											<h3>56 </h3>				
+										<!-- symbol -->
+											k
+										<!-- content -->
+											<h4>Follow Membar </h4>		
+				 <!-- counter part -->		
+			<!-- image -->
+							<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/shape-01.png" alt="" />
+				<!-- image -->
+									<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/social-thumb3.png" alt="" />
+				<!--======  START wittr_car_top_right ======-->
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b1.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b3.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b4.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b5.png" alt="" /></a>
+								<!-- image -->
+										<a href="#">
+										<img src="https://themexbd.com/poket/seo/wp-content/uploads/2022/01/b2.png" alt="" /></a>
+				<!--====== PART ENDS ======-->		
+										<!-- title center -->
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title top -->
+															<h2>How We Work</h2>		
+							<!-- icon position -->
+							<!-- end icon position -->
+							<!-- title middle -->
+															<h3>Check Out Our Latest Blog</h3>		
+														<!-- title bottom -->
+							<!-- image -->
+														<!-- icon -->
+							<!-- bar -->
+														<!-- circle bar -->
+							<!-- content -->
+							<!-- inner title -->
+								<!-- Blog Section -->
+									<!-- image -->
+											<!--  post meta -->
+																																						<a href="https://valentinshvalb.ru/author/valentinshvalb/"> By Admin ValentinShvalb .</a>
+																																																				<a href="#"></a> 02 Окт 2025
+											<!-- title -->
+											<h2><a href="https://valentinshvalb.ru/2025/10/02/%d0%bf%d1%80%d0%b8%d0%b2%d0%b5%d1%82-%d0%bc%d0%b8%d1%80/">Привет, мир!</a></h2>
+											<!-- content -->
+																							<p>Добро пожаловать в WordPress. Это ваша первая запись. Отредактируйте или удалите</p>																					
+									<!-- image -->
+										<a href="https://valentinshvalb.ru/2022/02/26/the-security-risks-of-owne-change-package/"> <img width="390" height="350" src="https://valentinshvalb.ru/wp-content/uploads/2020/10/themex-blog1-390x350.jpg" alt="" decoding="async" /> </a>
+											<!--  post meta -->
+																																						<a href="https://valentinshvalb.ru/author/valentinshvalb/"> By Admin ValentinShvalb .</a>
+																																																				<a href="#"></a> 26 Фев 2022
+											<!-- title -->
+											<h2><a href="https://valentinshvalb.ru/2022/02/26/the-security-risks-of-owne-change-package/">The Security Risks Of Owne Change Package</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://valentinshvalb.ru/2022/02/26/best-seo-new-tips-you-will-read-this-year/"> <img width="390" height="350" src="https://valentinshvalb.ru/wp-content/uploads/2020/10/themex-blog2-390x350.jpg" alt="" decoding="async" /> </a>
+											<!--  post meta -->
+																																						<a href="https://valentinshvalb.ru/author/valentinshvalb/"> By Admin ValentinShvalb .</a>
+																																																				<a href="#"></a> 26 Фев 2022
+											<!-- title -->
+											<h2><a href="https://valentinshvalb.ru/2022/02/26/best-seo-new-tips-you-will-read-this-year/">Best SEO New Tips You Will Read This Year</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+									<!-- image -->
+										<a href="https://valentinshvalb.ru/2022/02/26/change-to-trade-credit-policy-and-procedures-2/"> <img width="390" height="350" src="https://valentinshvalb.ru/wp-content/uploads/2020/10/themex-blog3-390x350.jpg" alt="" decoding="async" /> </a>
+											<!--  post meta -->
+																																						<a href="https://valentinshvalb.ru/author/valentinshvalb/"> By Admin ValentinShvalb .</a>
+																																																				<a href="#"></a> 26 Фев 2022
+											<!-- title -->
+											<h2><a href="https://valentinshvalb.ru/2022/02/26/change-to-trade-credit-policy-and-procedures-2/">Change To Trade Credit Policy And Procedures</a></h2>
+											<!-- content -->
+																							<p>There are many variations passages of Lorem Ipsum available, but the</p>																					
+			<!-- Blog Section -->]]></content>
+	</node>
+	<node>
+		<id><![CDATA[1868]]></id>
+		<title><![CDATA[Privacy Policy]]></title>
+		<content><![CDATA[<!-- wp:heading --><h2>Who we are</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>Our website address is: https://themexbd.com/poket/seo.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Comments</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor&#8217;s IP address and browser user agent string to help spam detection.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Media</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Cookies</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select &quot;Remember Me&quot;, your login will persist for two weeks. If you log out of your account, the login cookies will be removed.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Embedded content from other websites</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Who we share your data with</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you request a password reset, your IP address will be included in the reset email.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>How long we retain your data</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.</p><!-- /wp:paragraph --><!-- wp:paragraph --><p>For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>What rights you have over your data</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.</p><!-- /wp:paragraph --><!-- wp:heading --><h2>Where we send your data</h2><!-- /wp:heading --><!-- wp:paragraph --><p><strong class="privacy-policy-tutorial">Suggested text: </strong>Visitor comments may be checked through an automated spam detection service.</p><!-- /wp:paragraph -->]]></content>
+	</node>
+</data>

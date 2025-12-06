@@ -1,0 +1,74 @@
+
+---Загруженные файлы---
+Файлы импорта для: Theme - poket SEO были успешно загружены!
+Начальное максимальное время выполнения = 300
+Информация о файлах:
+Сайт URL = http://195.133.15.45
+Файл данных = /var/www/shvalbvalentin/wp-content/plugins/themex-ppro-elementor//includes/demo/poket.xml
+Файл виджета = /var/www/shvalbvalentin/wp-content/plugins/themex-ppro-elementor//includes/demo/poket-widgets.wie
+Файл настройки темы = /var/www/shvalbvalentin/wp-content/plugins/themex-ppro-elementor//includes/demo/poket-export.dat
+Файлы Redux:
+poket_opt -> /var/www/shvalbvalentin/wp-content/plugins/themex-ppro-elementor//includes/demo/poket_opt.json 
+
+
+------
+Новый вызов AJAX!
+
+
+------
+Новый вызов AJAX!
+
+
+------
+Новый вызов AJAX!
+
+
+---Импорт виджетов---
+Blog Left Sidebar : 
+
+Поиск - Нет заголовка - Импортировано
+Рубрики - Categories - Импортировано
+Облако меток - Tag Cloud - Импортировано
+Изображение - Нет заголовка - Импортировано
+Мета - Нет заголовка - Импортировано
+EM Recent Portfolio - Our Gallery - Импортировано
+Календарь - Calendar - Импортировано
+
+Blog Right Sidebar : 
+
+Поиск - Нет заголовка - Импортировано
+Рубрики - Нет заголовка - Импортировано
+Мета - Нет заголовка - Импортировано
+Рубрики - Categories - Импортировано
+EM Recent Posts - Recent Post - Импортировано
+Облако меток - Tag Cloud - Импортировано
+Изображение - Нет заголовка - Импортировано
+EM Recent Portfolio - Our Gallery - Импортировано
+Календарь - Calendar - Импортировано
+
+Footer widget 1 : 
+
+EM: Short Description With Icon - Нет заголовка - Импортировано
+
+Footer widget 2 : 
+
+Меню навигации - Service Link - Импортировано
+
+Footer widget 3 : 
+
+EM Address Widget - Address - Импортировано
+
+Footer widget 4 : 
+
+Меню навигации - Quick Links - Импортировано
+
+
+
+---Импортирование настроек Redux---
+Импорт настроек Redux для: poket_opt завершено успешно!
+
+---Импорт настроек темы---
+Импорт настроек темы завершен!
+
+---ocdi/after_import---
+
